@@ -15,7 +15,7 @@ const Footer = () => {
         
         {/* Copyright */}
         <div className="text-body-md font-body-md text-outline text-center md:text-left">
-          © 2024 SARANYA S. ENGINEERED FOR EXCELLENCE.
+          © 2026 SARANYA S. ENGINEERED FOR EXCELLENCE.
         </div>
         
         {/* Social Links */}

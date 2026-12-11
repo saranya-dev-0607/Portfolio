@@ -11,7 +11,7 @@ const ResumeSection = () => {
           <p className="text-label-md font-label-md text-outline tracking-widest mb-2 reveal">EXPERTISE & CREDENTIALS</p>
           <h2 className="font-headline-lg text-headline-lg mb-6 reveal" style={{ transitionDelay: '100ms' }}>Resume / CV</h2>
           <p className="max-w-2xl mx-auto font-body-lg text-body-lg text-on-surface-variant reveal" style={{ transitionDelay: '200ms' }}>
-            Freelance Full Stack Developer specializing in React, Django, and modern web applications.
+            Python Full Stack &amp; AI Application Developer with 2+ years of experience across Healthcare Technology and Generative AI.
           </p>
         </div>
 
@@ -20,7 +20,7 @@ const ResumeSection = () => {
           <div className="lg:col-span-4 space-y-8 reveal text-left" style={{ transitionDelay: '300ms' }}>
             <h3 className="font-headline-md text-headline-md">Download My Resume</h3>
             <p className="font-body-md text-body-md text-on-surface-variant">
-              Get a comprehensive overview of my experience, technical skills, and freelance projects in a printer-friendly PDF format.
+              Get a comprehensive overview of my professional experience, technical skills, and key projects in a printer-friendly PDF format.
             </p>
             
             <div className="flex flex-col gap-4">

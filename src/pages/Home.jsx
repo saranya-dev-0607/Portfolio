@@ -85,76 +85,139 @@ const Home = () => {
 
   // Static Data Arrays
   const techStack = [
-    { name: 'React', delay: 100 },
-    { name: 'Django', delay: 200 },
-    { name: 'JavaScript', delay: 300 },
-    { name: 'Python', delay: 400 },
+    { name: 'Python', delay: 100 },
+    { name: 'Django & DRF', delay: 150 },
+    { name: 'FastAPI', delay: 200 },
+    { name: 'React.js', delay: 250 },
+    { name: 'Generative AI', delay: 300 },
+    { name: 'Google ADK', delay: 350 },
+    { name: 'Gemini', delay: 400 },
+    { name: 'RAG & Qdrant', delay: 450 },
     { name: 'PostgreSQL', delay: 500 },
-    { name: 'REST API', delay: 600 },
+    { name: 'MySQL', delay: 550 },
   ];
 
   const experience = [
     {
-      title: 'Freelance Projects',
-      description: 'Building client-specific web solutions from scratch.',
-      period: 'PRESENT',
+      role: 'AI Developer',
+      company: 'Proglabs',
+      location: 'Coimbatore, Tamil Nadu',
+      project: 'AI Market Intelligence & Research Platform',
+      domain: 'Artificial Intelligence / Generative AI',
+      period: 'DEC 2025 – PRESENT',
+      technologies: ['Python', 'FastAPI', 'Google ADK', 'Gemini', 'RAG', 'PostgreSQL', 'Qdrant'],
+      highlights: [
+        'Contributed to an AI-powered market intelligence platform automating research workflows and evidence-backed report generation.',
+        'Built multi-agent orchestration using Google ADK to coordinate specialized AI agents for planning, source discovery, and analysis.',
+        'Developed FastAPI backend APIs and automated source extraction pipelines across websites, PDFs, and structured data.',
+        'Implemented RAG-based hybrid retrieval (Qdrant vector search + BM25), Reciprocal Rank Fusion (RRF), and document reranking.',
+        'Worked on evidence validation, citation mapping, conflict detection, and automated research reports using Gemini.',
+      ],
       delay: 0,
       active: true,
     },
     {
-      title: 'Self-Learning & Development',
-      description: 'Mastering React, Django, and modern architectural patterns.',
-      period: '2023 - 2024',
+      role: 'Backend Developer',
+      company: 'Tecnospice',
+      location: 'Coimbatore, Tamil Nadu',
+      project: 'eMedHub – Hospital Management System',
+      domain: 'Healthcare / Hospital Management',
+      period: 'JUL 2025 – NOV 2025',
+      technologies: ['Python', 'Django REST Framework', 'React.js', 'MySQL'],
+      highlights: [
+        'Developed and maintained RESTful APIs using Python and Django REST Framework for hospital operations.',
+        'Implemented CRUD workflows, serializers, and data validation for patient records and appointment management.',
+        'Built backend business logic with Django models, views, and ORM, integrated with React.js frontend components.',
+        'Performed API testing with Postman, debugging, and MySQL database query optimization.',
+      ],
       delay: 100,
       active: false,
     },
     {
-      title: 'Building Real-World Apps',
-      description: 'Developing full-stack prototypes to solve niche problems.',
-      period: '2023',
+      role: 'Junior Full Stack Developer',
+      company: 'Hi Exceed',
+      location: 'Chennai, Tamil Nadu',
+      project: 'MedRecord Pro – Healthcare Management System',
+      domain: 'Healthcare Technology',
+      period: 'MAY 2024 – JUL 2025',
+      technologies: ['Python', 'Django', 'Django REST Framework', 'React.js', 'MySQL'],
+      highlights: [
+        'Built backend functionalities for telehealth integration, online consultations, video sessions, and secure patient-provider messaging.',
+        'Implemented appointment scheduling, rescheduling, cancellation, and provider availability management.',
+        'Worked on Electronic Health Record (EHR) integration for medical records, consultation history, and treatment documentation.',
+        'Contributed to healthcare analytics dashboards, patient risk assessment, predictive insights, and role-based access control.',
+      ],
       delay: 200,
-      active: false,
-    },
-    {
-      title: 'Skill Accumulation',
-      description: 'Foundational computer science concepts and language proficiency.',
-      period: 'INITIATION',
-      delay: 300,
       active: false,
     },
   ];
 
   const benefits = [
-    { icon: 'code', title: 'Clean Code', desc: 'Focusing on readability, modularity, and long-term maintainability of every codebase.', delay: 0 },
-    { icon: 'devices', title: 'Responsive Design', desc: 'Ensuring seamless experiences across all screen sizes from mobile to ultra-wide desktop.', delay: 100 },
-    { icon: 'layers', title: 'Full Stack', desc: 'Bridging the gap between creative frontend design and powerful backend infrastructure.', delay: 200 },
-    { icon: 'api', title: 'API Integration', desc: 'Expertly connecting diverse services and databases through efficient RESTful APIs.', delay: 300 },
-    { icon: 'bolt', title: 'Fast Learning', desc: 'Rapidly adapting to new frameworks and tools to stay at the forefront of technology.', delay: 400 },
-    { icon: 'psychology', title: 'Problem Solving', desc: 'Approaching technical hurdles with analytical thinking and creative engineering.', delay: 500 },
+    {
+      icon: 'local_hospital',
+      title: 'Healthcare Technology',
+      desc: 'Experience building Hospital & Healthcare Management Systems, EHR integrations, telehealth, appointment scheduling, and analytics.',
+      delay: 0,
+    },
+    {
+      icon: 'auto_awesome',
+      title: 'Generative AI & Agents',
+      desc: 'Hands-on with Google ADK, Gemini, and multi-agent orchestration to automate complex research workflows and report generation.',
+      delay: 100,
+    },
+    {
+      icon: 'manage_search',
+      title: 'RAG & Hybrid Retrieval',
+      desc: 'Designing RAG pipelines with Qdrant vector search, BM25 keyword search, Reciprocal Rank Fusion (RRF), and reranking.',
+      delay: 200,
+    },
+    {
+      icon: 'api',
+      title: 'Backend & REST APIs',
+      desc: 'Engineering scalable backends in Python, Django, DRF, and FastAPI with JWT authentication, RBAC, and optimized SQL queries.',
+      delay: 300,
+    },
+    {
+      icon: 'layers',
+      title: 'Full Stack Delivery',
+      desc: 'Connecting React.js interfaces with relational databases (PostgreSQL, MySQL) and clean MVC / RESTful architectures.',
+      delay: 400,
+    },
+    {
+      icon: 'verified',
+      title: 'Evidence & Reliability',
+      desc: 'Focused on citation mapping, conflict detection, evidence validation, and thorough API testing using Postman.',
+      delay: 500,
+    },
   ];
 
   const projects = [
     {
-      title: 'E-Commerce Platform',
-      description: 'A full-featured digital storefront with complex inventory management.',
-      tags: ['REACT', 'DJANGO'],
-      img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCWfHXwtOBFk76PCGrDHtUdGP3T9n7GvjF3vrVAFmBvheS9KihdIwW5fI69AI3xf41KBMrjnMpRrUigDO1-gtCAPrEUZRRuC8jojozySyyTkvWL05FURQdo_wQsRTABiFLp7sI0NhIlqh3GC1e5KrUPAqu3kn1UmWkZYONfMJEk5SHyTLhZx1c-WYTI9tP8W_062hmZAoRonbGoWPsYQLyiHEglQ7MNUiR6voLjxX4MYYnmZoUbZTs5V2YHSouqsi6qy4Eb-CHHsKW_',
+      title: 'AI Market Intelligence & Research Platform',
+      company: 'Proglabs',
+      icon: 'psychology',
+      description: 'AI-powered research platform orchestrating multi-agent workflows with Google ADK, hybrid RAG retrieval (Qdrant + BM25 + RRF), citation mapping, and Gemini report generation.',
+      tags: ['PYTHON', 'FASTAPI', 'GOOGLE ADK', 'GEMINI', 'QDRANT', 'RAG'],
       delay: 0,
-      link: 'http://ecommerce.codebysaya.site/',
+      link: '#experience',
     },
     {
-      title: 'Business Landing Website',
-      description: 'High-performance corporate presence focusing on conversion optimization.',
-      tags: ['REACT', 'TAILWIND'],
-      img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDnNPbrmf4N_xVbe8zH7MKvQgHgWXV71kmNVV6R-qe4uRLWcKznvJKzenofdVRMfYfYT1nWS1ve7GBqpVerURj2XDXEMd5l3P4r9Cg9TZWsime9SrKDN9XyjU_eU7F2Ak9gZkG4FSWwmpSKHPvEWS7YXJYWfkzcfE7bAZlk2T0uCoI7SPnGUEcQXxyonHQpO0RyG4UZEmPji4sJGK9eh6ht_BApxod86E16-Ot9qZwC17OyjTFGCmKGC_HTBjdIn7n9Yn4KIB6krJwC',
+      title: 'eMedHub – Hospital Management System',
+      company: 'Tecnospice',
+      icon: 'medical_services',
+      description: 'Hospital management platform for patient records, appointment operations, and clinical workflows backed by Django REST Framework APIs, React.js, and optimized MySQL queries.',
+      tags: ['PYTHON', 'DJANGO REST', 'REACT.JS', 'MYSQL'],
       delay: 150,
+      link: '#experience',
     },
     {
-      title: 'Portfolio & Service Site',
-      description: 'A dynamic portfolio engine built to showcase creative work.',
-      tags: ['DJANGO', 'POSTGRES'],
-      img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCH4TPuJYaJ9Kx_npfb9vrFjKQC7XC0WoduEjRABAboYf1cqKRjABgU5_poY2N5V7-yYYKprkDFdpznnWOp3IawakW07elymbrsQe8gshNmGnII0UDXuGnebPCcE64c4wnQQYWXnaH2AhBVUMMd96jOHEPr9y2EKnOoKJXn-drKiS-edUVBzSAurZeyrvP7xSYSrmXZCkHU2DQEYL679pZ5_HsxHKtGmf2TRdyZGa1sEa0GFAliaS4sbU6GUZyNbl2Vl6qKReEMyDUB',
+      title: 'MedRecord Pro – Healthcare Management System',
+      company: 'Hi Exceed',
+      icon: 'monitor_heart',
+      description: 'Digital healthcare platform supporting telehealth video consultations, Electronic Health Record (EHR) integration, scheduling, predictive analytics dashboards, and RBAC.',
+      tags: ['DJANGO', 'DRF', 'REACT.JS', 'MYSQL', 'EHR'],
       delay: 300,
+      link: '#experience',
     },
   ];
 
@@ -169,13 +232,13 @@ const Home = () => {
           className="text-label-md font-label-md text-outline tracking-widest mb-4 reveal active" 
           style={{ transitionDelay: '200ms' }}
         >
-          FULL STACK DEVELOPER
+          PYTHON FULL STACK DEVELOPER · HEALTHCARE AI · GENERATIVE AI
         </p>
         <p 
           className="max-w-2xl font-body-lg text-body-lg text-on-surface-variant mb-12 reveal active" 
           style={{ transitionDelay: '400ms' }}
         >
-          Building scalable web applications with modern frontend and backend technologies. Focused on performance, architecture, and user-centric design.
+          Python Full Stack &amp; AI Application Developer with 2+ years of experience building scalable healthcare management platforms, RESTful backends, and multi-agent Generative AI research systems.
         </p>
         <div 
           className="flex flex-col sm:flex-row gap-6 reveal active" 
@@ -213,22 +276,22 @@ const Home = () => {
           <div className="reveal">
             <h2 className="font-headline-lg text-headline-lg mb-8 text-left">About Me</h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant mb-6 text-left">
-              I am a passionate Full Stack Developer embarking on a professional journey to build digital experiences that matter. My focus lies at the intersection of aesthetic frontend interfaces and robust backend systems.
+              I am a Python Full Stack Developer and AI Application Developer with 2+ years of experience building web applications and AI-powered solutions across Healthcare Technology and Artificial Intelligence domains.
             </p>
             <p className="font-body-lg text-body-lg text-on-surface-variant mb-8 text-left">
-              As a fresher freelancer, I bring a learning mindset and a deep commitment to writing clean, maintainable code. I thrive in solving complex problems and continuously expanding my technical repertoire.
+              My work spans Django, Django REST Framework, FastAPI, React.js, MySQL, and PostgreSQL—alongside Generative AI systems using Google ADK, Gemini, multi-agent orchestration, and hybrid RAG pipelines with Qdrant and BM25.
             </p>
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6">
-                <h4 className="text-headline-md font-headline-md mb-2 text-left">Learning</h4>
+                <h4 className="text-headline-md font-headline-md mb-2 text-left">2+ Years</h4>
                 <p className="text-on-surface-variant text-body-md font-body-md text-left">
-                  Always evolving with modern web standards.
+                  Production experience in Healthcare Tech &amp; AI platforms.
                 </p>
               </Card>
               <Card className="p-6">
-                <h4 className="text-headline-md font-headline-md mb-2 text-left">Precision</h4>
+                <h4 className="text-headline-md font-headline-md mb-2 text-left">B.Tech IT</h4>
                 <p className="text-on-surface-variant text-body-md font-body-md text-left">
-                  Meticulous attention to UI and UX details.
+                  Mahendra Institute of Technology (CGPA: 8.54).
                 </p>
               </Card>
             </div>
@@ -238,26 +301,26 @@ const Home = () => {
             <div className="aspect-square bg-surface-container-high rounded-2xl overflow-hidden group">
               <img 
                 className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700" 
-                alt="A professional, artistic portrait" 
+                alt="Saranya S portrait" 
                 src={aboutImage}
               />
             </div>
             <Card className="absolute -bottom-10 -left-10 px-6 py-5 rounded-xl w-[280px]">
-              <p className="text-headline-md font-headline-md mb-1 text-left">Freelance</p>
+              <p className="text-headline-md font-headline-md mb-1 text-left">AI &amp; Full Stack</p>
               <p className="text-on-surface-variant text-label-md font-label-md text-left leading-[1.6]">
-                Open for collaboration on<br />innovative web projects.
+                Building scalable APIs,<br />RAG pipelines &amp; health tech.
               </p>
             </Card>
           </div>
         </div>
       </section>
 
-      {/* Experience Timeline */}
+      {/* Experience & Education Timeline */}
       <section className="py-section-padding px-gutter" id="experience">
         <div className="max-w-container-max mx-auto">
           <div className="mb-16 reveal text-left">
-            <p className="text-label-md font-label-md text-outline tracking-widest mb-2">JOURNEY</p>
-            <h2 className="font-headline-lg text-headline-lg">Freelance &amp; Learning</h2>
+            <p className="text-label-md font-label-md text-outline tracking-widest mb-2">CAREER &amp; EDUCATION</p>
+            <h2 className="font-headline-lg text-headline-lg">Professional Experience</h2>
           </div>
           
           <div className="space-y-12">
@@ -272,26 +335,65 @@ const Home = () => {
                     exp.active ? 'bg-primary' : 'bg-primary/40'
                   }`} 
                 />
-                <div className="flex flex-col md:flex-row md:justify-between gap-4 text-left">
+                <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-2 mb-4 text-left">
                   <div>
-                    <h3 className="font-headline-md text-headline-md">{exp.title}</h3>
-                    <p className="text-on-surface-variant text-body-md font-body-md">
-                      {exp.description}
+                    <h3 className="font-headline-md text-headline-md">{exp.role}</h3>
+                    <p className="text-on-surface font-body-md text-body-md font-medium">
+                      {exp.company} · <span className="text-on-surface-variant font-normal">{exp.location}</span>
+                    </p>
+                    <p className="text-label-md font-label-md text-outline mt-1">
+                      PROJECT: {exp.project} ({exp.domain})
                     </p>
                   </div>
-                  <span className="text-label-md font-label-md text-outline">{exp.period}</span>
+                  <span className="text-label-md font-label-md text-outline shrink-0">{exp.period}</span>
+                </div>
+
+                <ul className="space-y-2 mb-4 text-left list-disc list-inside text-on-surface-variant text-body-md font-body-md">
+                  {exp.highlights.map((item, hIdx) => (
+                    <li key={hIdx}>{item}</li>
+                  ))}
+                </ul>
+
+                <div className="flex flex-wrap gap-2">
+                  {exp.technologies.map((tech, tIdx) => (
+                    <span
+                      key={tIdx}
+                      className="bg-surface-container-high border border-outline-variant/20 px-3 py-1 rounded-full text-[12px] font-label-md text-on-surface-variant"
+                    >
+                      {tech}
+                    </span>
+                  ))}
                 </div>
               </div>
             ))}
+
+            {/* Education Entry */}
+            <div 
+              className="relative pl-12 border-l border-outline-variant/20 reveal"
+              style={{ transitionDelay: '300ms' }}
+            >
+              <div className="absolute left-[-5px] top-0 w-[9px] h-[9px] rounded-full bg-primary/40" />
+              <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-2 text-left">
+                <div>
+                  <h3 className="font-headline-md text-headline-md">Bachelor of Technology in Information Technology</h3>
+                  <p className="text-on-surface font-body-md text-body-md font-medium">
+                    Mahendra Institute of Technology · <span className="text-on-surface-variant font-normal">Namakkal, Tamil Nadu</span>
+                  </p>
+                  <p className="text-label-md font-label-md text-outline mt-1">CGPA: 8.54</p>
+                </div>
+                <span className="text-label-md font-label-md text-outline shrink-0">2020 – 2024</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Why Hire Me (Bento Style) */}
+      {/* Domain Expertise (Bento Style) */}
       <section className="py-section-padding px-gutter bg-surface-container-lowest">
         <div className="max-w-container-max mx-auto">
           <div className="mb-16 text-center reveal">
-            <h2 className="font-headline-lg text-headline-lg">Why Hire Me</h2>
+            <p className="text-label-md font-label-md text-outline tracking-widest mb-2">CORE CAPABILITIES</p>
+            <h2 className="font-headline-lg text-headline-lg">Domain Expertise</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {benefits.map((benefit, idx) => (
@@ -325,16 +427,25 @@ const Home = () => {
               <Card 
                 key={idx}
                 noBackdrop
-                className="group flex flex-col p-4 rounded-3xl"
+                className="group flex flex-col p-6 rounded-3xl bg-surface-container-lowest border border-outline-variant/20"
                 reveal
                 revealDelay={project.delay}
               >
-                <div className="aspect-[4/5] bg-surface-container-high rounded-2xl overflow-hidden border border-outline-variant/20 mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
-                  <img 
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" 
-                    alt={project.title} 
-                    src={project.img}
-                  />
+                <div className="aspect-[16/10] bg-gradient-to-br from-surface-container-high to-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 mb-6 p-6 flex flex-col justify-between transition-transform duration-500 group-hover:scale-[1.02]">
+                  <div className="flex items-center justify-between">
+                    <span className="text-label-md font-label-md text-outline tracking-widest uppercase">
+                      {project.company}
+                    </span>
+                    <span className="material-symbols-outlined text-3xl text-primary/80 group-hover:text-primary transition-colors">
+                      {project.icon}
+                    </span>
+                  </div>
+                  <div className="text-left">
+                    <div className="h-1 w-12 bg-primary/40 rounded-full mb-2 group-hover:w-20 transition-all duration-500" />
+                    <p className="text-label-md font-label-md text-on-surface-variant">
+                      PRODUCTION ARCHITECTURE
+                    </p>
+                  </div>
                 </div>
                 
                 <div className="flex flex-wrap gap-2 mb-4">
@@ -356,12 +467,10 @@ const Home = () => {
                 </p>
                 <a 
                   className="mt-auto flex items-center gap-2 text-label-md font-label-md hover:underline underline-offset-8 transition-all text-left" 
-                  href={project.link || "#"}
-                  target={project.link ? "_blank" : undefined}
-                  rel={project.link ? "noopener noreferrer" : undefined}
+                  href={project.link}
                 >
-                  VIEW CASE STUDY 
-                  <span className="material-symbols-outlined text-sm">north_east</span>
+                  VIEW EXPERIENCE DETAILS 
+                  <span className="material-symbols-outlined text-sm">arrow_downward</span>
                 </a>
               </Card>
             ))}
@@ -383,14 +492,26 @@ const Home = () => {
               </p>
               
               <div className="space-y-8">
-                <a className="flex items-center gap-6 group" href="mailto:saranya.s@example.com">
+                <a className="flex items-center gap-6 group" href="mailto:saranya06072003@gmail.com">
                   <div className="w-16 h-16 rounded-full border border-outline-variant/20 flex items-center justify-center group-hover:border-primary group-hover:bg-primary/5 transition-all">
                     <span className="material-symbols-outlined">mail</span>
                   </div>
                   <div>
                     <p className="text-label-md font-label-md text-outline">EMAIL</p>
+                    <p className="text-headline-md font-headline-md group-hover:text-primary transition-colors break-all">
+                      saranya06072003@gmail.com
+                    </p>
+                  </div>
+                </a>
+
+                <a className="flex items-center gap-6 group" href="tel:+919363083010">
+                  <div className="w-16 h-16 rounded-full border border-outline-variant/20 flex items-center justify-center group-hover:border-primary group-hover:bg-primary/5 transition-all">
+                    <span className="material-symbols-outlined">call</span>
+                  </div>
+                  <div>
+                    <p className="text-label-md font-label-md text-outline">PHONE</p>
                     <p className="text-headline-md font-headline-md group-hover:text-primary transition-colors">
-                      hello@codebysaya.site
+                      +91 9363083010
                     </p>
                   </div>
                 </a>
